@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet by M'Gane - Boutique de Gâteaux Artisanaux</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🎂 Sweet by M'Gane</div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#panier" class="panier-btn">🛒 Panier (<span id="count-panier">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Héros -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Bienvenue chez Sweet by M'Gane</h1>
+            <p>Des gâteaux artisanaux délicieux, faits avec amour</p>
+            <button class="btn-primary" onclick="document.getElementById('produits').scrollIntoView({behavior: 'smooth'})">
+                Découvrir nos produits
+            </button>
+        </div>
+    </section>
+
+    <!-- Section Produits -->
+    <section id="produits" class="produits">
+        <div class="container">
+            <h2>Notre sélection de gâteaux</h2>
+            <div class="grille-produits" id="grille-produits">
+                <!-- Les produits seront générés par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Nous contacter</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p><strong>Email :</strong> contact@sweetbymgane.com</p>
+                    <p><strong>Téléphone :</strong> +33 1 23 45 67 89</p>
+                    <p><strong>Adresse :</strong> 123 Rue des Saveurs, Paris 75000</p>
+                </div>
+                <form class="formulaire-contact">
+                    <input type="text" placeholder="Votre nom" required>
+                    <input type="email" placeholder="Votre email" required>
+                    <textarea placeholder="Votre message" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Panier -->
+    <div id="modal-panier" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="fermerPanier()">&times;</span>
+            <h2>Mon Panier</h2>
+            <div id="contenu-panier" class="contenu-panier">
+                <!-- Contenu du panier -->
+            </div>
+            <div class="total-panier">
+                <strong>Total : <span id="total-prix">0.00</span> €</strong>
+            </div>
+            <button class="btn-primary" onclick="commander()">Commander</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sweet by M'Gane. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
